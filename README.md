@@ -147,3 +147,17 @@ npm run check:smoke -- smoke.json   # fails if the report shows a broken window
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 SoulApps.
+
+
+## Fresh clone setup
+
+Requires Node.js 20.19+ or 22.12+.
+
+```bash
+npm install
+npm run dev
+# preview UI with fake contacts:
+npm run dev -- --demo
+```
+
+If Electron's binary is missing after `npm install`, run `node node_modules/electron/install.js`. Optional environment variables are in `.env.example`.
